@@ -29,6 +29,12 @@
   },
   "economy": {
     "history": {
+      "2026-12-04": [
+        "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+        "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+        "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+        "0x128e8e725fff25f7ab942cbdae8eca9ed287ea8efc6cfa1cc9b1230f2fca2162"
+      ],
       "2026-12-03": [
         "0xf17ad24eb4ad57926495b114149c765b9b95bc286eadc91cbbfa901ceb10d0b8",
         "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
@@ -46,10 +52,6 @@
         "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
         "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
         "0xac32e73aa9e0dae801d88d4f81efd2ef3fa0f04b815f3a0e74426f0762e668cd"
-      ],
-      "2026-11-29": [
-        "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
-        "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e"
       ]
     }
   },
