@@ -65,6 +65,7 @@
   },
   "other": {
     "history": {
+      "2026-12-05": [],
       "2026-12-04": [],
       "2026-12-03": [
         "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf",
@@ -75,10 +76,6 @@
         "0xf53d2cf86bf4ea3c6a0bfb739cc0dded28001dde6eee5f90b8bb6716ce33571a",
         "0xaeaf80f1329c6cadd72dc18a30b48d821235fe79c56314f807c16222f0719f77",
         "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf"
-      ],
-      "2026-12-01": [
-        "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf",
-        "0xf53d2cf86bf4ea3c6a0bfb739cc0dded28001dde6eee5f90b8bb6716ce33571a"
       ]
     }
   }
